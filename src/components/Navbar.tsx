@@ -55,21 +55,7 @@ export function Navbar() {
   return (
     <header className={`site-navbar${isSolid ? ' site-navbar--solid' : ''}`}>
       <a className="site-navbar__brand" href="/" onClick={() => setMenuOpen(false)}>
-        <img
-          className="site-navbar__logo site-navbar__logo--arms"
-          src="/Amoirie.png"
-          width={140}
-          height={140}
-          alt="Armoiries de la République de Côte d'Ivoire"
-        />
-        <span className="site-navbar__divider" aria-hidden="true" />
-        <img
-          className="site-navbar__logo site-navbar__logo--skills"
-          src="/logo.png"
-          width={280}
-          height={72}
-          alt="Accueil"
-        />
+        Votre chanson
       </a>
 
       <div className="site-navbar__actions">

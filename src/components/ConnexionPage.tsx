@@ -128,7 +128,6 @@ export function ConnexionPage() {
         </button>
 
         <header className="auth-modal__header">
-          <img className="auth-modal__logo" src="/logo.png" alt="" />
           <div className="auth-modal__header-copy">
             <p className="auth-modal__brand">Votre chanson personnalisée</p>
             <h1 id="auth-modal-title">{title}</h1>

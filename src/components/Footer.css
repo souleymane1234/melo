@@ -31,27 +31,15 @@
   align-items: flex-start;
 }
 
-.site-footer__brand-logo {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px;
+.site-footer__brand-name {
+  display: inline-block;
   margin: 0 0 16px;
-}
-
-.site-footer__logo {
-  display: block;
-  height: 72px;
-  width: auto;
-  object-fit: contain;
-}
-
-.site-footer__logo--ortt {
-  height: 54px;
-}
-
-.site-footer__logo--lta {
-  height: 54px;
+  font-family: var(--display, var(--sans));
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: inherit;
+  text-decoration: none;
 }
 
 .site-footer__tagline {

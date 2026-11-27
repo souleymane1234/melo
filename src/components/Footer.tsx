@@ -69,21 +69,8 @@ export function Footer() {
     <footer className="site-footer" aria-label="Pied de page">
       <div className="site-footer__main">
         <section className="site-footer__brand" aria-label="Plateforme musicale">
-          <a className="site-footer__brand-logo" href="/#accueil" aria-label="Accueil">
-            <img
-              className="site-footer__logo site-footer__logo--ortt"
-              src="/lta.png"
-              alt="Révèle Ton Talent"
-              width={160}
-              height={56}
-            />
-            <img
-              className="site-footer__logo site-footer__logo--lta"
-              src="/ortt.png"
-              alt="LTA"
-              width={160}
-              height={56}
-            />
+          <a className="site-footer__brand-name" href="/#accueil">
+            Votre chanson
           </a>
           <p className="site-footer__tagline">
             Des chansons personnalisées pour les moments les plus précieux de la vie.
